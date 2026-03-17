@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Carrinho</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="index">
+        <div class="logoname">
+            <a href="home.html" class="home">Bee's Store</a>
+            <img src="../img/logo.png" class="logoindex" width="50" height="auto"/>
+        </div>
+    </header>
+
+    <main class="cart">
+        <h2>Meu Carrinho</h2>
+
+        <!-- Container onde os itens do carrinho serão renderizados pelo JS -->
+        <div id="cart-items"></div>
+
+        <!-- Total do carrinho -->
+        <p id="cart-total"></p>
+
+        <!-- Botão finalizar compra -->
+        <button id="checkout-btn">Finalizar Compra</button>
+    </main>
+
+    <script src="../js/cart.js"></script>
+</body>
+</html>
